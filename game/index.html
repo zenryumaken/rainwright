@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAINWRIGHT — Tow a Living Cloud Over the Dry Meridian: 12 Valleys, 36 Contracts, 3 Tug Planes, 24 Refits, One Drought Clock</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10161f; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas {
+    width: min(100vw, 160vh); height: auto; aspect-ratio: 1280 / 800;
+    display: block; background: #87b5d6; cursor: pointer;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.55);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<noscript>RAINWRIGHT needs JavaScript: you tow a living rain cloud over 12 dry valleys.</noscript>
+<script src="src/data.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
